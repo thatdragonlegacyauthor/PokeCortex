@@ -1,0 +1,109 @@
+{
+  "document_title": "PokeLegacy Prime: Core Rulebook",
+  "version": "1.0-FINAL",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "The Trainer's Journey",
+      "sections": [
+        {
+          "section_number": 1.1,
+          "section_title": "The Core Mission",
+          "content": "Welcome, Trainer. This book is more than a set of rules; it is your guide to a world of adventure, friendship, and challenge. This is the PokeLegacy Prime system, a framework designed to help you and your friends tell your own unique Pokémon story. Every journey has a purpose, and ours is simple. The single most important rule, the one that guides every other, is the Core Mission: To create a shared, fun, and memorable adventure for everyone at the table. Every Pokémon you partner with, every rival you face, and every choice you make should serve this goal. The rules that follow are not meant to restrict you; they are the path that guides the incredible story you will create together. They are the map for your adventure."
+        },
+        {
+          "section_number": 1.2,
+          "section_title": "The World's Balance",
+          "content": "The world of Pokémon is defined by a fundamental balance between two great, opposing forces. These aren't good and evil, but something more primal, like the relationship between a sprawling, ancient forest and a silent, perfectly formed glacier. Understanding this push-and-pull is the key to understanding the challenges that lie ahead.",
+          " subsections": [
+            {
+              "title": "The Power of Bonds (Growth & Chaos)",
+              "content": "This is the untamed, vibrant energy of life itself. It's the limitless potential sleeping within a Pokémon egg, the unpredictable and exciting path of evolution, and the unbreakable friendship between a Trainer and their partner. In the Aethel region, the ancient legends say this power is embodied by the slumbering legendary, Yggdrys, the Cosmic Gardener."
+            },
+            {
+              "title": "The Threat of Control (Order & Stasis)",
+              "content": "This is the force of absolute, unchanging order. It is the cold, hard logic that sees Pokémon not as partners, but as tools to be optimized. It sees the world as a system to be controlled. In Aethel, its ultimate expression is the chilling, silent power of Fimbulstorm, the Primal Wyrm of Stasis."
+            }
+          ]
+        },
+        {
+          "section_number": 1.3,
+          "section_title": "The Spirit of Adventure",
+          "content": "The stories we tell in this world are guided by the Spirit of Adventure. This is the heart of every great Pokémon journey. It means that while the challenges are real and the stakes are high, our stories will always prioritize: Wonder over Dread, Friendship over Power, and Hope over Despair. This spirit shapes every aspect of the game, ensuring our story is a true Pokémon adventure."
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "The Rules of the Path",
+      "sections": [
+        {
+          "section_number": 2.1,
+          "section_title": "Core Concepts",
+          "content": "Every action you take that carries a risk of failure is resolved by assembling and rolling a pool of dice. This represents your Trainer's skill, your Pokémon's power, and your bond working together. Traits (like Skills or Powers) are assigned a die from d4 to d12. To perform an action, you build a Dice Pool of relevant Traits, roll them, choose two for your Total, and one for your Effect Die (the size of the die, not the number rolled, determines the magnitude of the effect)."
+        },
+        {
+          "section_number": 2.2,
+          "section_title": "Tests & Contests",
+          "content": "Tests are rolls against a static difficulty set by the Architect, used for overcoming obstacles. Contests are rolls against an active opponent, like in a Pokémon battle. The higher Total wins the exchange. A Heroic Success (beating a difficulty by 5+) grants an extra benefit."
+        },
+        {
+          "section_number": 2.3,
+          "section_title": "Assets & Complications",
+          "content": "Assets are temporary helpful Traits (e.g., High Ground d8) that you add to your dice pool. Complications are temporary harmful Traits (e.g., Twisted Ankle d8) that the Architect adds to their dice pool against you."
+        },
+        {
+          "section_number": 2.4,
+          "section_title": "Plot Points & Hero Dice",
+          "content": "Plot Points (PP) are a currency earned for roleplaying your character's flaws, which can be spent to gain advantages like adding dice to a roll. Hero Dice are special d8s earned for exceptional roleplaying that can be added to a roll after it's made to turn failure into success."
+        },
+        {
+          "section_number": 2.5,
+          "section_title": "The Doom Pool",
+          "content": "The Doom Pool is a pool of dice the Architect uses to represent the growing influence of the story's main threat. The Architect can use dice from this pool to power up villains and obstacles."
+        },
+        {
+          "section_number": 2.6,
+          "section_title": "Stress, Trauma, and Recovery",
+          "content": "Harm is tracked with Stress dice. Taking a hit means taking a Stress die (e.g., Physical Stress d8). If hit again, the die steps up (d8 to d10). If it goes past d12, the character is Stressed Out (fainted). This can cause a lasting Trauma Complication, which requires a narrative Recovery scene to heal."
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "chapter_title": "The Heart of a Trainer",
+      "sections": [
+        {
+          "section_number": 3.1,
+          "section_title": "Defining Your Character",
+          "content": "Your character is defined by three Distinctions: short, descriptive phrases (e.g., 'Hot-Headed Rival') rated at d8. Each has the Hinder SFX, allowing you to swap the d8 for a d4 on a roll to gain 1 PP."
+        },
+        {
+          "section_number": 3.2,
+          "section_title": "Your Identity: Path + Role",
+          "content": "Your character is a combination of your Path (your power source) and your Role (your specialty). A Path gives you your two main Prime Sets. A Role gives you a package of specific Skills and a unique starting SFX."
+        },
+        {
+          "section_number": 3.3,
+          "section_title": "The Four Paths",
+          "content": "At creation, assign a d10 and a d8 to the Traits in your chosen Path. The Paths are: The Partner Path (RELATIONSHIPS + POWERS), The Inner Power Path (VALUES + POWERS), The Tech Path (SKILLS + SIGNATURE ASSETS), and The Wild Path (RESOURCES + SKILLS)."
+        },
+        {
+          "section_number": 3.4,
+          "section_title": "The Nine Roles",
+          "content": "Your Role gives you three starting Skills at d8 and a unique SFX. The Roles are: Ace Trainer (Offense), Coordinator (Performance), Envoy (Social), Guardian (Defense), Infiltrator (Stealth), Doctor (Healing), Researcher (Knowledge), Ranger (Survival), and Sage (Spiritual Insight)."
+        },
+        {
+          "section_number": 3.5,
+          "section_title": "Bringing It All Together",
+          "content": "To create a character: 1. Choose a concept. 2. Write three Distinctions. 3. Choose a Path and assign d10/d8. 4. Choose a Role. 5. Add finishing touches like a name and goal."
+        },
+        {
+          "section_number": 3.6,
+          "section_title": "The Journey Forward",
+          "content": "Character growth is handled either through Session Records (spending logged sessions to buy upgrades) or Milestones (earning XP for completing story goals to spend on a menu of upgrades)."
+        }
+      ]
+    }
+  ]
+}
