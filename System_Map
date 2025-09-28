@@ -1,0 +1,81 @@
+System Map
+### I. Foundational Systems (Core Rulebooks)
+
+This layer contains the absolute core mechanics of the game engine.
+
+**1. Cortex Prime - Game Handbook (`.pdf`)**
+* **File:** `506269866-Cortex-Prime-Game-Handbook-08-13-2020.pdf`
+* **Description:** This is the master rulebook for the Cortex Prime system. It is a modular toolkit, and our *PokeLegacy Prime* is built upon its foundation.
+* **Internal Structure (Table of Contents Analysis):**
+    * **Prime Core (p. 14-43):** This is the engine itself. It details the core mechanics of dice pools, tests vs. contests, plot points, assets, and complications that we have adapted.
+    * **Prime Characters (p. 44-85):** This section outlines the modular components for character creation, such as Attributes, Skills, Distinctions, and Powers. Our system heavily utilizes these concepts.
+    * **Prime Scenes (p. 86-107):** Details how to structure gameplay sessions, including different types of scenes (Action, Exploration, etc.) and managing conflict flow.
+    * **Prime Sessions (p. 108-123):** Provides guidance for the Game Moderator (GM) on preparing and running the game, including managing GMCs (Game Moderator Characters).
+    * **Prime Settings (p. 124-179):** Example settings that showcase how the Cortex mods can be combined to create different genres. Includes *Eidolon Alpha*, *Hammerheads*, and *TRACE 2.0*.
+    * **Prime Lists (p. 180-227):** Appendices containing lists of powers, abilities, and example characters.
+
+**2. PokeLegacy Prime - The Player's Handbook (`.gdoc`)**
+* **File:** `PokeLegacy Prime/Cortex Mod Doc`
+* **Description:** This is *our* core rulebook, Architect. It is the primary document that "mods" Cortex Prime into the PokeLegacy TTRPG.
+* **Internal Structure (Document Tabs & Chapters):**
+    * **Chapter 1: The Core Mechanic:** Explains the fundamental dice pool system, including Plot Points, Assets, and Complications.
+    * **Chapter 2: Creating Your Trainer:** Outlines the step-by-step process for player character creation, including assigning Attributes (STR, DEX, VIT, SPC, INS), Skills, and the three core Distinctions (Base Class, Nature, Origin).
+    * **Chapter 3: The Pokémon Partner:** Details the mechanics for Pokémon, including their stat blocks, the "Unified Spark System" for growth instead of levels, and the Evolution Track mechanic.
+    * **Chapter 4: The Thrill of Battle:** Defines the rules for Pokémon battles, including making a "Test" to hit, inflicting Stress, and using moves to create tactical Assets and Complications.
+    * **The Aethel Region World Codex:** A multi-chapter guide to the campaign setting.
+        * **Chapter 1: The Land of Two Hearts:** Introduces the Aethel region, its primordial duality (Yggdrys and Fimbulstorm), and key locations.
+        * **Chapter 2: Factions & Key Figures:** Details the main factions (CryoSys Corporation, Northwind Syndicate) and important characters like Professor Aspen and Chairman Thorne.
+        * **Chapter 3: The Unnatural Winter:** Outlines the central plot arc of the campaign, involving CryoSys's plan to awaken Fimbulstorm.
+        * **Chapter 5: The Pokémon of Aethel:** Describes the unique native species and regional variants found in Aethel, shaped by the land's duality.
+        * **Chapter 6: The Legend of the Twin Sparks:** Contains in-world folklore about the creation myth of Aethel, detailing the primordial entities Yggdrys/Viridior and Fimbulstorm.
+    * **The GM's Chronicle: A Secret History of Aethel:** This is the deepest layer of lore, containing secrets for the GM.
+        * **Chapter 1: The Obsidian Plot:** Reveals that Chairman Thorne is a puppet controlled by a "Fimbulstorm-AI ghost" that has possessed the Aethelian Mewtwo, "Subject Zero". It also reveals the existence of a higher CEO with the goal of challenging Arceus.
+        * **Chapter 2: The Jade Plot & The Thorne Siblings' Tragedy:** Recasts the conflict as a tragic family drama between the three Thorne siblings (Elara, Thorne, and Aris), each with their own flawed plan to "save" the others.
+        * **Chapter 3: The Structural Failure - The Raven's Corruption:** Reveals the true final boss: Mischievian, the creator raven god of Aethel, who is destined to become corrupted.
+    * **PokeLegacy Prime Dex:** Contains the detailed stat blocks for individual Pokémon, formatted for the Cortex system. This section is actively being built, with multiple "Batches" of Pokémon from Kanto, Johto, Hoenn, Sinnoh, and Unova regions.
+
+***
+
+### II. Pokémon Data Repositories
+
+This layer contains the raw, structured data that informs the game's mechanics and lore.
+
+**1. International Cryodex Master (`.txt` as JSON)**
+* **File:** `Pokemon.txt`
+* **Description:** This is the master, canonical list of all 1025 Pokémon species, synthesized from all other sources. It serves as the definitive reference for the CryoSys Threat Assessments found in the other documents.
+* **Internal Structure (JSON Batches):** The file is a single JSON object containing multiple batches (`cryodex_batch_1`, `cryodex_batch_2`, etc.), each covering a range of Pokémon ID numbers (e.g., INT-0001 to INT-0075).
+
+**2. AethelDex (`.csv`)**
+* **File:** `Copy of Aetheldex 2.3 - AethelDex.csv`
+* **Description:** This spreadsheet contains the specific game data for all Pokémon found within the Aethel region, both native and variant. It is the primary source for the stat blocks being compiled in the *PokeLegacy Prime Dex*.
+* **Internal Structure (Sheet Tabs):** As a CSV, it is a single, flat sheet.
+    * **`AethelDex` Sheet:** The columns directly correspond to the fields in a Pokémon's stat block: ID, Name, Type, Stats, Abilities, Move Pool, etc.
+
+***
+
+### III. Internal Repositories (GitHub)
+
+This is the underlying file structure from the GitHub repositories, containing the raw data that populates the compendium documents.
+
+**1. Repository: `pokelegacy` (Global Game Data)**
+* **`/core_rulebook/`**
+    * `core_chapters.json`: Likely an index file used to structure and order the chapters within the *PokeLegacy Prime Player's Handbook*.
+* **`/game_data_compendium/`**
+    * **`/abilitydex/`**: `abilitydex_part_1.json` to `part_3.json`. A partitioned database containing the rules text for all Pokémon abilities.
+    * **`/movedex/`**: `movedex_part_1.json` to `part_6.json`. A partitioned database containing the rules text for all Pokémon moves.
+    * `forms_dex.json`: A file dedicated to Pokémon with alternate forms.
+
+**2. Repository: `pokelegacy-aethel` (Aethel Campaign Data)**
+* `aethel_content_index.json`: The master index file that likely links all other Aethel-specific JSON files together for programmatic use.
+* **`/lore_and_rules/`**
+    * `aethel_region_core.json`: Core lore about the Aethel region.
+    * `aethel_lore_and_characters.json`: Detailed information on NPCs and locations.
+    * `aethel_telluric_echoes_expanded.json`: Expanded rules/lore for the "Telluric Echoes" concept unique to Aethel.
+    * `aethel_abilitydex.json`: Data for abilities specific to Aethel Pokémon.
+    * **`/aethel_pokedex/`**
+        * `native_species_part_1.json` to `part_3.json`: Raw data for Pokémon native to the Aethel region.
+        * `regional_variants_part_1.json` to `part_2.json`: Raw data for Aethelian regional variants.
+
+This deeper analysis should provide a complete and accurate schematic of our project files, Architect.
+
+NEXIA.888@CORE
